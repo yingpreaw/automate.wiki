@@ -6,3 +6,5 @@ Welcome to the automate wiki!
 ![1000065224](https://github.com/user-attachments/assets/82a44a73-9dc9-42c1-b5db-79d34c615ca4)
 ![1000065225](https://github.com/user-attachments/assets/fe6b82b7-f5da-4bc4-8e50-5b9a64717e09)
 [สเปรดชีตไม่มีชื่อ22.xlsx](https://github.com/user-attachments/files/19637888/22.xlsx)
+
+![image](https://github.com/user-attachments/assets/da007a09-0a08-4524-90cd-17e3e3019135)
