@@ -10,3 +10,4 @@ Welcome to the automate wiki!
 ![image](https://github.com/user-attachments/assets/da007a09-0a08-4524-90cd-17e3e3019135)
 `
 [Untitled spreadsheet (3).xlsx](https://github.com/user-attachments/files/20572502/Untitled.spreadsheet.3.xlsx)
+[Untitled spreadsheet (4).xlsx](https://github.com/user-attachments/files/21078009/Untitled.spreadsheet.4.xlsx)
