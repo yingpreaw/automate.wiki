@@ -1,15 +1,1 @@
-
-[Template003_EmployeeAttendance1.0.xlsx](https://github.com/yingpreaw/automate/files/10966573/Template003_EmployeeAttendance1.0.xlsx)
-[Template003_EmployeeAttendance2.0.xlsx](https://github.com/yingpreaw/automate/files/10966574/Template003_EmployeeAttendance2.0.xlsx)
-[Template004_MachineDowntime1.0.xlsx](https://github.com/yingpreaw/automate/files/10966575/Template004_MachineDowntime1.0.xlsx)
-[Template005_CalculateNetworkTimeBetween2Dates1.0.xlsx](https://github.com/yingpreaw/automate/files/10966576/Template005_CalculateNetworkTimeBetween2Dates1.0.xlsx)
-[Template001_ProjectPlanGanttChart1.0.xlsx](https://github.com/yingpreaw/automate/files/10966577/Template001_ProjectPlanGanttChart1.0.xlsx)
-[Template001_ProjectPlanGanttChart3.0.xlsx](https://github.com/yingpreaw/automate/files/10966578/Template001_ProjectPlanGanttChart3.0.xlsx)
-[Template002_Invoice1.0.xlsx](https://github.com/yingpreaw/automate/files/10966579/Template002_Invoice1.0.xlsx)
-[Template008_OperationTimeChart1.0.xlsx](https://github.com/yingpreaw/automate/files/10966581/Template008_OperationTimeChart1.0.xlsx)
-[Template003_EmployeeAttendance3.0.xlsx](https://github.com/yingpreaw/automate/files/10966582/Template003_EmployeeAttendance3.0.xlsx)
-[Template003_EmployeeAttendance3.1.xlsx](https://github.com/yingpreaw/automate/files/10966583/Template003_EmployeeAttendance3.1.xlsx)
-[Template009_InventoryWaterfallChart1.0.xlsx](https://github.com/yingpreaw/automate/files/10966584/Template009_InventoryWaterfallChart1.0.xlsx)
-[Template010_ParetoAnalysisChart1.0.xlsx](https://github.com/yingpreaw/automate/files/10966585/Template010_ParetoAnalysisChart1.0.xlsx)
-[Template001_ProjectPlanGanttChart2.0.xlsx](https://github.com/yingpreaw/automate/files/10966586/Template001_ProjectPlanGanttChart2.0.xlsx)
-![image](https://github.com/yingpreaw/automate/assets/117055745/a239567a-da3e-458e-9a61-9972c4b4469d)
+a
