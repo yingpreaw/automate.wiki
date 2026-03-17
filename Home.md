@@ -1,3 +1,8 @@
+
+![Info Graphic Thank You SMS Notification](https://github.com/user-attachments/assets/3927f600-feab-48e4-bfc5-4515c156dabb)
+
+
+
 [
 [Gen_Collection_Port_CAL4_Litigation_PreSteering_v1.6.pdf](https://github.com/user-attachments/files/25816183/Gen_Collection_Port_CAL4_Litigation_PreSteering_v1.6.pdf)
 Gen_Collection_Port_CAL4_Litigation_PreSteering_v1.4.pptx](https://github.com/user-attachments/files/25721446/Gen_Collection_Port_CAL4_Litigation_PreSteering_v1.4.pptx)
