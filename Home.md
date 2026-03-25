@@ -3,6 +3,7 @@
 
 
 
+[NCB_Executive_Ledger.pptx](https://github.com/user-attachments/files/26246108/NCB_Executive_Ledger.pptx)
 
 
 ![Info Graphic Thank You SMS Notification](https://github.com/user-attachments/assets/3927f600-feab-48e4-bfc5-4515c156dabb)
