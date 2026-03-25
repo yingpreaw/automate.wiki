@@ -1,4 +1,10 @@
 
+[NCB_Summary_เพิ่ม Business IL&PW_v2.pptx](https://github.com/user-attachments/files/26244475/NCB_Summary_.Business.IL.PW_v2.pptx)
+
+
+
+
+
 ![Info Graphic Thank You SMS Notification](https://github.com/user-attachments/assets/3927f600-feab-48e4-bfc5-4515c156dabb)
 
 
