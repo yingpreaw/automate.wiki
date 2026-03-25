@@ -1,6 +1,7 @@
 
 [NCB_Summary_เพิ่ม Business IL&PW_v2.pptx](https://github.com/user-attachments/files/26244475/NCB_Summary_.Business.IL.PW_v2.pptx)
 
+[งานนำเสนอไม่มีชื่อ.pptx](https://github.com/user-attachments/files/26247910/default.pptx)
 
 
 [NCB_Executive_Ledger.pptx](https://github.com/user-attachments/files/26246108/NCB_Executive_Ledger.pptx)
