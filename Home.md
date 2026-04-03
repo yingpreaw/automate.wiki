@@ -1,4 +1,7 @@
 
+[RCT QC Screenshot.pdf](https://github.com/user-attachments/files/26452309/RCT.QC.Screenshot.pdf)
+
+
 [น้ำหนัก.pdf](https://github.com/user-attachments/files/26328559/default.pdf)
 
 [NCB_Summary_เพิ่ม Business IL&PW_v2.pptx](https://github.com/user-attachments/files/26244475/NCB_Summary_.Business.IL.PW_v2.pptx)
