@@ -1,4 +1,6 @@
 
+<img width="868" height="1887" alt="S__50151455" src="https://github.com/user-attachments/assets/bcc91532-3f9a-4aaa-a099-83695ad4374c" />
+
 [revised_content_professional (1) (1).pptx](https://github.com/user-attachments/files/26490868/revised_content_professional.1.1.pptx)
 
 
