@@ -1,3 +1,8 @@
+
+[lg_status_import_manager_ui.html](https://github.com/user-attachments/files/27103085/lg_status_import_manager_ui.html)
+
+[stitch_lg_status_import_manager.zip](https://github.com/user-attachments/files/27103091/stitch_lg_status_import_manager.zip)
+
 [25-CAL-11_Additional_function_on_SAM_system-InfraSteering-20260427.pptx](https://github.com/user-attachments/files/26997078/25-CAL-11_Additional_function_on_SAM_system-InfraSteering-20260427.pptx)
 
 [Flow NCB Monthly.xlsx](https://github.com/user-attachments/files/27004198/Flow.NCB.Monthly.xlsx)
