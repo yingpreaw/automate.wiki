@@ -1,4 +1,6 @@
 
+<img width="869" height="1883" alt="image" src="https://github.com/user-attachments/assets/ccb3244a-b12b-4ffd-8079-e9f29c4dc671" />
+
 [lg_status_import_manager_ui.html](https://github.com/user-attachments/files/27103085/lg_status_import_manager_ui.html)
 
 [stitch_lg_status_import_manager.zip](https://github.com/user-attachments/files/27103091/stitch_lg_status_import_manager.zip)
