@@ -1,4 +1,6 @@
 
+[RCT_QC_Voice_Call_Volume_Talktime_template.xlsx](https://github.com/user-attachments/files/28052285/RCT_QC_Voice_Call_Volume_Talktime_template.xlsx)
+
 <img width="1721" height="862" alt="approve oa return" src="https://github.com/user-attachments/assets/2cf05c98-d85f-4ec4-bbda-5a5b40ff5f98" />
 
 <img width="1843" height="864" alt="test" src="https://github.com/user-attachments/assets/b163632f-58d7-4a37-a04f-5458991c8fd1" />
