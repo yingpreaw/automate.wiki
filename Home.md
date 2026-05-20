@@ -1,4 +1,6 @@
 
+<img width="1843" height="864" alt="test" src="https://github.com/user-attachments/assets/b163632f-58d7-4a37-a04f-5458991c8fd1" />
+
 [[Infra-Steering#2]_Project 26-CAL-12 Gen collection port CAL4 (Litigation).pptx](https://github.com/user-attachments/files/27764991/Infra-Steering.2._Project.26-CAL-12.Gen.collection.port.CAL4.Litigation.pptx)
 <img width="831" height="695" alt="image" src="https://github.com/user-attachments/assets/f78cbde0-911c-47b1-80ea-c798cc5d5ab9" />
 
