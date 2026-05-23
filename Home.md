@@ -1,5 +1,6 @@
 
 
+<img width="612" height="287" alt="Picture1" src="https://github.com/user-attachments/assets/049e9eb9-8aa9-43f0-99c9-1dad95b5cb5b" />
 
 [Gen_Core_4_Secure_Architecture_Blueprint (2) (1).pptx](https://github.com/user-attachments/files/28149525/Gen_Core_4_Secure_Architecture_Blueprint.2.1.pptx)
 [Gen_Core_4_Secure_Architecture_Blueprint (2) (1).pptx](https://github.com/user-attachments/files/28149525/Gen_Core_4_Secure_Architecture_Blueprint.2.1.pptx)
