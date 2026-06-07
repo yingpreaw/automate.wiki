@@ -1,4 +1,6 @@
 
+[CAL.4_Litigation_Automation_Blueprint_(2) (2).pptx](https://github.com/user-attachments/files/28685277/CAL.4_Litigation_Automation_Blueprint_.2.2.pptx)
+
 <img width="1322" height="734" alt="1780558453642" src="https://github.com/user-attachments/assets/6d8f10cc-2bb2-48c1-8cb0-ddff82df6f10" />
 <img width="2752" height="1536" alt="The_Future_of_AI-Driven_QA" src="https://github.com/user-attachments/assets/71956ed0-5099-4c94-990e-02afdcb05f99" />
 
