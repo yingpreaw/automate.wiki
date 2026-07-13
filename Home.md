@@ -1,4 +1,8 @@
 
+[แบบประเมินผลการปฎิบัติงาน_62041 นายสิรภัทร เฮ.xls](https://github.com/user-attachments/files/29952664/_62041.xls)
+
+
+
 [CAL.4_Litigation_Automation_Blueprint_(2) (2).pptx](https://github.com/user-attachments/files/28685277/CAL.4_Litigation_Automation_Blueprint_.2.2.pptx)
 
 <img width="1322" height="734" alt="1780558453642" src="https://github.com/user-attachments/assets/6d8f10cc-2bb2-48c1-8cb0-ddff82df6f10" />
